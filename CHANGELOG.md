@@ -1,5 +1,9 @@
 [Full Changelog & Previous Releases](https://github.com/keyboardturner/Lorekeeper/releases)
 
+# 0.4.9
+
+12.1.7 toc update
+
 # 0.4.8a
 
 Some data fixes/cleanup, added Forever filter option and removed unobtainable filtering from Forever client

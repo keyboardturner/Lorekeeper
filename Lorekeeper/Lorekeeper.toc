@@ -1,4 +1,4 @@
-## Interface: 120100, 120105
+## Interface: 120105, 120107
 ## Title: Lorekeeper
 ## Notes: Collect and store ingame text items in an adaptive library.
 ## Author: Keyboardturner
